@@ -1,0 +1,32 @@
+    Currently only manual installation is available.
+    It's pretty simple and consists mostly of copying some files at dedicated locations.
+
+
+##Manual installation
+
+There are 3 steps required to let you start BlackBerry development with Visual Studio:
+
+1. [Optional] Download and extract **BlackBerry NDK for Visual Studio** (aka bbndk_vs)
+
+ Typical location: "C:\bbndk_vs"
+
+ This is a hosting area for 10.2+ NDKs. It let's you download and install any new NDK, simulator or debug versions of Runtime Libraries. It also provides Java VM (as some BlackBerry tools used are written in Java). It's optional since the plugin works perfectly fine with any other already installed NDK. In case you skipped that step, JavaHome will need to be specified in plugin settings inside Visual Studio.
+
+2. [Required] Download and extract new MSBuild platforms
+
+ Typical location: "C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0" on 64-bit machines
+
+ or "C:\Program Files\MSBuild\Microsoft.Cpp\v4.0" on 32-bit machines.
+
+ It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects. Targeting this new platform will let you compile your code using QCC, package it into BAR file, sign it and deploy on simulator or device.
+
+3. [Optional] Download and install **VSIX package** for your Visual Studio version
+
+ Skipping this step is possible (as MSBuild extensions do all the job), but not recommended. The VSIX package is the essential part of this project and enables inside Visual Studio features like:
+ * BlackBerry dedicated menus
+ * new BB10 and PlayBook related projects and project-items
+ * Target FileSystem Navigator - to copy files and folders to/from the device or simulator
+ * GDB debugger
+ * custom bar-descriptor.xml editor
+
+ _NOTE: Custom VSIX packages are not allowed for VS Express editions._
