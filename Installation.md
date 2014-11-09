@@ -1,18 +1,21 @@
     Currently only manual installation is available.
-    It's pretty simple and consists mostly of copying some files at dedicated locations.
+    It's simple and consists mostly of copying some files at dedicated locations.
 
 
 ##Manual installation
 
 There are 3 steps required to let you start BlackBerry development with Visual Studio:
 
-1. [Optional] Download and extract **BlackBerry NDK for Visual Studio** (aka bbndk_vs)
+1. [_Optional_] Download and extract **BlackBerry NDK for Visual Studio** (aka bbndk_vs)
 
  Typical location: "C:\bbndk_vs"
 
  This is a hosting area for 10.2+ NDKs. It let's you download and install any new NDK, simulator or debug versions of Runtime Libraries. It also provides Java VM (as some BlackBerry tools used are written in Java). It's optional since the plugin works perfectly fine with any other already installed NDK. In case you skipped that step, JavaHome will need to be specified in plugin settings inside Visual Studio.
 
-2. [Required] Download and extract new MSBuild platforms
+ If you haven't extract it into location mentioned above, you will need to specify it via plugin settings, too.
+
+
+2. [**Required**] Download and extract **new MSBuild platforms**
 
  Typical location: "C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0" on 64-bit machines
 
@@ -20,13 +23,14 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects. Targeting this new platform will let you compile your code using QCC, package it into BAR file, sign it and deploy on simulator or device.
 
-3. [Optional] Download and install **VSIX package** for your Visual Studio version
+3. [_Optional_] Download and install **VSIX package** for your Visual Studio version
 
  Skipping this step is possible (as MSBuild extensions do all the job), but not recommended. The VSIX package is the essential part of this project and enables inside Visual Studio features like:
  * BlackBerry dedicated menus
- * new BB10 and PlayBook related projects and project-items
- * Target FileSystem Navigator - to copy files and folders to/from the device or simulator
- * GDB debugger
+ * new BB10 and PlayBook related projects and project-items that appear in Visual Studio wizards
+ * new tool-window - Target FileSystem Navigator - to copy files and folders to/from the device or simulator without leaving the IDE
+ * integrated GDB debugger
  * custom bar-descriptor.xml editor
+ * and more!
 
- _NOTE: Custom VSIX packages are not allowed for VS Express editions._
+> _NOTE: Custom VSIX packages are not allowed for VS Express editions._
