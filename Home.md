@@ -16,9 +16,11 @@ They made this plugin open-sourced. And this is a moment, when I entered the sta
 It's now far better, than this plugin used to be. Also my goal changed. I want now it to become a competitive product to Momentics. I want you as a developer to install it and do, whatever you need to develop an application for BlackBerry OS, renew you developer tokens, create new debug-tokens, download new NDKs and never ever be forced do install Momentics and launch it again. Maybe that action will trigger some thoughts inside the company to rethink their tools strategy. Please remember, details do matter!
 
 #Is it really FREE and open-sourced?
-Yes, that's correct. I am a developer and want to create something useful for developers. Hopefully at the end of the day it will make your future Visual Studio integrations better. Or you will see my coding-style and will hire me, to improve your extensions.
+Yes, that's correct. Let's make it clear here - full source-code is available for _free_, **no strings attached**, even for use in commercial products.
 
-The code you are looking at now is the result of months of my work. It's clean and simple. More of that - its full source-code is available for _free_, **no strings attached**, even for use in commercial products.
+The code you are looking at now is the result of months of my work. It's clean and simple. Above that I am a developer and want to create something useful for other developers. Hopefully at the end of the day using my software you will create an awsome application for BB10 OS. And that application will bring you millions!
+
+Or if you are only interested in sources, maybe it will make your future Visual Studio integrations better, looking at tricks I have implemented. Or maybe you will see my coding-style and will hire me, to improve your extensions.
 
 #Code Contribution
 There is only one requirement involved in participation in this code. Since I am continuously pushing parts of this code to [master repository](/blackberry/VSPlugin), you will need to sign some documents first to become the BlackBerry's [open-source contributor](http://blackberry.github.io/howToContribute.html) and appear on the [list of approved signatories](http://blackberry.github.io/approvedSignatories.html). After that I won't make any problems accepting the changes, unless I find something in source-code of the pull-request.
