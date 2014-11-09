@@ -2,6 +2,8 @@
 
 [[Supported Platforms]]
 
+[[Features]]
+
 Configuration
 
  * [[Installation]]
