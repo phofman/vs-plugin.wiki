@@ -12,3 +12,6 @@ List of known problems _(last update 2014-11-09)_:
 4. The bar-descriptor editor removes all comments (#27)
 > **Comment:** No workaround for now.
 
+5. Opening any BlackBerry project disables IntelliSense error highlighting.
+> **Comment:** Since the extra Qt/Cascades syntax in C++ files breaks IntelliSense parsing of header files, the plugin disables error highlighting. Otherwise almost whole source-code in an application could be red underscored.
+
