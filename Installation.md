@@ -10,7 +10,7 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  Typical location: "C:\bbndk_vs"
 
- This is a hosting area for 10.2+ NDKs. It let's you download and install any new NDK, simulator or debug versions of Runtime Libraries. It also provides Java VM (as some BlackBerry tools used are written in Java). It's optional since the plugin works perfectly fine with any other already installed NDK. In case you skipped that step, JavaHome will need to be specified in plugin settings inside Visual Studio.
+ This is a hosting area for 10.2+ NDKs. It let's you download and install any new NDK, simulator or debug versions of Runtime Libraries. It also provides Java VM (as some used BlackBerry tools are written in Java). It's optional since the plugin works perfectly fine with any other already installed NDK. In case you skipped that step, JavaHome will need to be specified in plugin settings inside Visual Studio.
 
  If you haven't extract it into location mentioned above, you will need to specify it via plugin settings, too.
 
