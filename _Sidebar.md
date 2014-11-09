@@ -8,8 +8,9 @@ Configuration
 
  * [[Developer Certificate]]
 
-[[Getting Started Guide]]
  * [[Environment Setup]]
+
+[[Getting Started Guide]]
  * [[Create New Project]]
  * [[Port Existing Project]]
  * [[Debug Project]]
