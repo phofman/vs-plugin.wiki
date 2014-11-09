@@ -15,7 +15,7 @@ Although the plugin tries to search for already installed SDKs, you might want t
 
 ![New SDK](images/add-ndk-bbndk-vs.png)
 
-> If you don't have 'bbndk_vs' installed and set on General tab, the list of possible actions will be limited. You can only add existing ones SDKs from desired location.
+> If you don't have 'bbndk_vs' installed and set on General tab, the list of possible actions will be limited. You can only add existing SDKs from desired location.
 
 ![New SDK without bbndk_vs](images/add-ndk.png)
 
@@ -28,6 +28,8 @@ Although the plugin tries to search for already installed SDKs, you might want t
 ![Target Devices](images/bb-options-targets.png)
 
 ![New Target Device](images/add-device.png)
+
+New device dialog allows for testing the connectivity. In case of any problems they will be displayed instantly. If the connection succeeds, it will also suggest the name, based on read the target device identification.
 
 # 3. Upload debug-token
 
