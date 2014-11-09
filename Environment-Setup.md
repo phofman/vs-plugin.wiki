@@ -29,7 +29,7 @@ Although the plugin tries to search for already installed SDKs, you might want t
 
 ![New Target Device](images/add-device.png)
 
-New device dialog allows for testing the connectivity. In case of any problems they will be displayed instantly. If the connection succeeds, it will also suggest the name, based on read the target device identification.
+New device dialog allows for testing the connectivity. In case of any problems they will be displayed instantly. If the connection succeeds, it will also suggest the name, based on read target device's identificator.
 
 # 3. Upload debug-token
 
