@@ -15,3 +15,6 @@ List of known problems _(last update 2014-11-09)_:
 5. Opening any BlackBerry project disables IntelliSense error highlighting.
 > **Comment:** Since the extra Qt/Cascades syntax in C++ files breaks IntelliSense parsing of header files, the plugin disables error highlighting. Otherwise almost whole source-code in an application could be red underscored.
 
+6. Sometimes after breakpoint hit in Cascades application **Frame not in module** window is shown instead the source-code.
+> **Workaround:** Open 'Threads' window or press the refresh button next to any variable in 'Watch' window.
+
