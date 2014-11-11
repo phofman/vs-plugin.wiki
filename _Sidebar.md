@@ -17,10 +17,11 @@ Configuration
  * [[Port Existing Project]]
  * [[Debug Project]]
  * [[Creating Marketplace Release Version]]
+ * [[FAQ]]
 
 [[Roadmap]]
 
-[[Troubleshooting]]
+[[Change Log]]
 
 [[Known Issues]]
 
