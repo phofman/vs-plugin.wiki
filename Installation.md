@@ -6,7 +6,7 @@
 
 There are 3 steps required to let you start BlackBerry development with Visual Studio:
 
-1. [_Optional_] Download and extract **BlackBerry NDK for Visual Studio** (aka bbndk_vs)
+1. [_Optional_] Download and extract **[BlackBerry NDK for Visual Studio](/phofman/vs-plugin/releases/tag/v3.0.1-bbndk)** (aka [bbndk_vs](/phofman/vs-plugin/releases/tag/v3.0.1-bbndk))
 
  Typical location: "C:\bbndk_vs"
 
@@ -15,7 +15,7 @@ There are 3 steps required to let you start BlackBerry development with Visual S
  If you haven't extract it into location mentioned above, you will need to specify it via plugin settings, too.
 
 
-2. [**Required**] Download and extract **new MSBuild platforms**
+2. [**Required**] Download and extract **[new MSBuild platforms](/phofman/vs-plugin/releases/latest)**
 
  Typical location: "C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0" on 64-bit machines
 
@@ -23,7 +23,7 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects. Targeting this new platform will let you compile your code using QCC, package it into BAR file, sign it and deploy on simulator or device.
 
-3. [_Optional_] Download and install **VSIX package** for your Visual Studio version
+3. [_Optional_] Download and install **[VSIX package](/phofman/vs-plugin/releases/latest)** for your Visual Studio version
 
  Skipping this step is possible (as MSBuild extensions do all the job), but not recommended. The VSIX package is the essential part of this project and enables inside Visual Studio features like:
  * BlackBerry dedicated menus
