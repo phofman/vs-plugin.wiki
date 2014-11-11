@@ -12,7 +12,7 @@ Configuration
 
  * [[Environment Setup]]
 
-[[Getting Started Guide]]
+Getting Started
  * [[Create New Project]]
  * [[Port Existing Project]]
  * [[Debug Project]]
