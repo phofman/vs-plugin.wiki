@@ -5,7 +5,7 @@
 * seamless Visual Studio integration
  * dedicated MSBuild platform
  * dedicated project templates
- * dedicated project-items
+ * dedicated project-item templates
  * dedicated plugin settings
  * dedicated BlackBerry project settings
  * dedicated set of Output Windows logging all actions
