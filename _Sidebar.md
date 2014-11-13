@@ -12,6 +12,8 @@ Configuration
 
  * [[Environment Setup]]
 
+ * [[Registry Settings]]
+
 Getting Started
  * [[Create New Project]]
  * [[Port Existing Project]]
