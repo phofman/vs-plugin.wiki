@@ -8,6 +8,7 @@
  * dedicated project-items
  * dedicated plugin settings
  * dedicated BlackBerry project settings
+ * dedicated set of Output Windows logging all actions
 * support for x86 and ARMv7 toolchains
 * integrated GDB debugger
 * copy files to and from the target device directly inside Visual Studio
