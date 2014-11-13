@@ -10,13 +10,27 @@ This guide will quickly explain, how to achieve it effortlessly.
 
 2. Confirm files added to Visual Studio project
 
+ The wizard scans for files that belong to the Momentics' project and suggests their transfer. Uncheck any on the list, to avoid that transfer operation to happen. If option to copy from source project has been specified, than the whole source-tree will be duplicated as in original location.
+
+ There are two possibilities, where to place imported files:
+  * inside totally new project (Cascades or Native Core)
+  * or inside already existing project from the currently opened solution.
+
+ Select the one that matches best your needs. Also, new project may be created in the same folder, where original Momentics project is. Otherwise it will be created as a subfolder next to the opened solution (or if solution doesn't exist yet, inside the default location for new projects of Visual Studio).
+
+ The new project 
  ![Import Summary](images/project-import-summary.png)
 
  > This window displays only files from subfolders of specified project location.
 
-3. Enjoy ready to build and deployment project.
+ > Note: copying files into target project will silently overwrite all duplicated files.
+
+3. Enjoy ready to build-and-deploy project
+
+ Solution is being updated and it internally reflects the directory structure of source-code.
 
  ![Imported Project](images/project-import-done.png)
 
  And you are **DONE**!!
- 
+
+ > Note: The original Momentics project **stays unchanged**. 
