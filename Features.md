@@ -2,17 +2,17 @@
 
 * compile, link, sign C/C++ application projects for BB10 platform inside Visual Studio
 * support for OpenGL and Cascades applications
-* seamless Visual Studio integration
- * dedicated MSBuild platform
+* support for x86 and ARMv7 toolchains
+* native Visual Studio integration:
+ * dedicated MSBuild platform for BlackBerry
  * dedicated project templates
  * dedicated project-item templates
  * dedicated plugin settings
  * dedicated BlackBerry project settings
  * dedicated set of Output Windows logging all actions
-* support for x86 and ARMv7 toolchains
-* integrated GDB debugger
-* copy files to and from the target device directly inside Visual Studio
-* bar-descriptor visual editor
+ * dedicated tool-window to copy files to/from the target device
+ * integrated GDB debugger
+ * bar-descriptor visual editor
 
 
 #Not Supported Features
