@@ -10,7 +10,7 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  Typical location: "C:\bbndk_vs"
 
- This is a hosting area for 10.2+ NDKs. It let's you download and install any new NDK, simulator or debug versions of Runtime Libraries. It also provides Java VM (as some used BlackBerry tools are written in Java). It's optional since the plugin works perfectly fine with any other already installed NDK. In case you skipped that step, JavaHome will need to be specified in plugin settings inside Visual Studio.
+ This is a hosting area for 10.2+ NDKs. It let's you download and install any new NDK, simulator or debug versions of Runtime Libraries. It also provides Java VM (as some used BlackBerry tools are written in Java). It's optional since the plugin works perfectly fine with any other already installed NDK and doesn't need to download anything. In case you skipped that step, JavaHome will need to be specified in plugin settings inside Visual Studio (or directly - check [[Registry Settings]]).
 
  If you haven't extract it into location mentioned above, you will need to specify it via plugin settings, too.
 
@@ -21,16 +21,18 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  or "C:\Program Files\MSBuild" on 32-bit machines.
 
- It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects (from Microsoft.Cpp folder) and required BlackBerry QNX-tools. Targeting this new platform will let you compile your code using QCC and tools will let you to package it into a BAR file, sign and deploy on simulator or device.
+ It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects (from Microsoft.Cpp folder) and required BlackBerry QNX-tools. Targeting this new platform will let you compile your code using QCC and tools will enable packaging it into a BAR file, signing and deployment on simulator or device.
 
 3. [_Optional_] Download and install **[VSIX package](/phofman/vs-plugin/releases/latest)** for your Visual Studio version
+
+ If you want to enable the plugin inside multiple versions of Visual Studio, download and install as many VSIX packages as you like. It's all possible and more - you will need to configure it only once! All the plugins share the sample storage, where the settings are kept ([[Registry Settings]]).
 
  Skipping this step is possible (as MSBuild extensions do all the job), but not recommended. The VSIX package is the essential part of this project and enables inside Visual Studio features like:
  * BlackBerry dedicated menus
  * new BB10 and PlayBook related projects and project-items that appear in Visual Studio wizards
  * new tool-window - Target FileSystem Navigator - to copy files and folders to/from the device or simulator without leaving the IDE
  * integrated GDB debugger
- * custom bar-descriptor.xml editor
+ * custom bar-descriptor.xml visual editor
  * and more!
 
 > _NOTE: Custom VSIX packages are not allowed for VS Express editions._
