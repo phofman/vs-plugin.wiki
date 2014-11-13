@@ -2,7 +2,7 @@ After installation you might need to do some extra steps, that will configure yo
 
 The VSIX package (check: [[Installation]]) will create a **BlackBerry** main menu, next to the Tools inside Visual Studio. Click Options to be moved directly to dedicated UI, that will let you examine every detail of the plugin.
 
-![Top Menu](images/bb-top-menu.png)
+![Top Menu](images/bb-top-menu-options.png)
 
 > Plugin doesn't start automatically. You must open any project or click any command from that menu to make it happen. Otherwise all dynamic lists (of installed NativeCore SDKs, devices and simulators) could appear empty.
 
