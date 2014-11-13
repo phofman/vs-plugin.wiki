@@ -15,25 +15,25 @@ It is enough to rename the last part of this path to VSPlugin and whole porting 
 
 #Fields
 
-Name | Type | Default Value | Description
---- | --- | --- | ---
-CachedAuthorID | string | | Cached value of AuthorID field from debug-token; used when creating new projects to populate in bar-descriptor.xml
-CachedAuthorName | string | | Cached value of Author field from debug-token
-certificate | string | author.p12 | Name of the developer's certificate file
-CSKPass| string | | Password to the local developer certificate's database
-device_IP | <ip> as string | | IP of currently selected target device to deploy to
-device_name | string | | Name of currently selected target device
-device_password | string | | Password of currently selected target device
-devices | multi-string | | Set of 4-lines descriptors of all defined devices inside Visual Studio; lines define: name, type (device or simulator), IP and password of each device
-JavaHomePath | string | Java found inside bbndk_vs | Define the path, where Java for x86 can be found for BlackBerry QNX-tools
-NDKFamilyType | enum | phone | Type of currently selected NDK; possible values: phone or tablet; introduced to help limit some features not available in PlayBook NDK
-NDKHostPath | string | | Path to host-tools of currently selected NDK
-NDKRemotePath | string | | Path to currently selected Runtime Libraries
-NDKTargetPath | string | | Path to target-tools of currently selected NDK
-QNXToolsPath | string | $(ProgramFiles32)\MSBuild\BlackBerry\QnxTools\bin | Location of QNX-tools used to package, sign and upload BAR files
-simulator_IP | <ip> as string | | IP of currently selected simulator
-simulator_name | string | | Name of currently selected simulator
-simulator_password (obsolete) | string | | Password of currently selected simulator
-VSNDKPath | string | %SystemDrive%\bbndk_vs | Path to bbndk_vs folder location
-VSNDKConfigPath | string | %VSNDKPath%\..\qconfig | Path to the configuration folder of the bbndk_vs
+Name | Type | Description
+--- | --- | ---
+CachedAuthorID | string | Cached value of AuthorID field from debug-token; used when creating new projects to populate in bar-descriptor.xml
+CachedAuthorName | string | Cached value of Author field from debug-token
+certificate | string | Name of the developer's certificate file; ```default: author.p12```
+CSKPass| string | Password to the local developer certificate's database
+device_IP | string | IP of currently selected target device to deploy to
+device_name | string | Name of currently selected target device
+device_password | string | Password of currently selected target device
+devices | multi-string | Set of 4-lines descriptors of all defined devices inside Visual Studio; lines define: name, type (device or simulator), IP and password of each device
+JavaHomePath | string | Define the path, where Java for x86 can be found for BlackBerry QNX-tools; ```default: Java found inside bbndk_vs```
+NDKFamilyType | string | Type of currently selected NDK; possible values: ```phone``` or ```tablet```; introduced to help limit some features not available in PlayBook NDK; ```default: phone```
+NDKHostPath | string | Path to host-tools of currently selected NDK
+NDKRemotePath | string | Path to currently selected Runtime Libraries
+NDKTargetPath | string | Path to target-tools of currently selected NDK
+QNXToolsPath | string | Location of QNX-tools used to package, sign and upload BAR files; ```default: $(ProgramFiles32)\MSBuild\BlackBerry\QnxTools\bin```
+simulator_IP | string | IP of currently selected simulator
+simulator_name | string | Name of currently selected simulator
+simulator_password (obsolete) | string | Password of currently selected simulator
+VSNDKPath | string | Path to bbndk_vs folder location; ```default: %SystemDrive%\bbndk_vs```
+VSNDKConfigPath | string | Path to the configuration folder of the bbndk_vs; ```default: %VSNDKPath%\..\qconfig```
 
