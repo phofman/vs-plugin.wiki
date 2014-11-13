@@ -17,11 +17,11 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
 2. [**Required**] Download and extract **[new MSBuild platforms](/phofman/vs-plugin/releases/latest)**
 
- Typical location: "C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0" on 64-bit machines
+ Typical location: "C:\Program Files (x86)\MSBuild" on 64-bit machines
 
- or "C:\Program Files\MSBuild\Microsoft.Cpp\v4.0" on 32-bit machines.
+ or "C:\Program Files\MSBuild" on 32-bit machines.
 
- It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects. Targeting this new platform will let you compile your code using QCC, package it into BAR file, sign it and deploy on simulator or device.
+ It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects (from Microsoft.Cpp folder) and required BlackBerry QNX-tools. Targeting this new platform will let you compile your code using QCC and tools will let you to package it into a BAR file, sign and deploy on simulator or device.
 
 3. [_Optional_] Download and install **[VSIX package](/phofman/vs-plugin/releases/latest)** for your Visual Studio version
 
