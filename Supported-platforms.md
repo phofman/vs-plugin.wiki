@@ -12,6 +12,7 @@ This plugin has been written in a way to work on extreme configurations. It work
 * Visual Studio 2010 Professional or above
 * Visual Studio 2012 Professional or above
 * Visual Studio 2013 Professional or above
+* Visual Studio 2013 Community Edition!
 * Visual Studio Express for Windows (with limited set of features - only edition, compilation and deployment)
 
 The same time it runs on:
