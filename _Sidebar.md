@@ -18,8 +18,10 @@ Getting Started
  * [[Create New Project]]
  * [[Port Existing Project]]
  * [[Debug Project]]
+ * [[Target Navigator]]
  * [[Creating Marketplace Release Version]]
  * [[FAQ]]
+ * [[Samples]]
 
 [[Roadmap]]
 
