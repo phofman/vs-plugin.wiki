@@ -2,7 +2,7 @@ By default the 'Release' target of the project will try to build non-debug versi
 
 To succeed you will have to:
 
-1. Register at BlackBerry and obtain the certificates necessary to sign applications ([[Developer Certificates]]). Its status is displayed at top-right corner of the **Signing** tab in plugin's settings.
+1. Register at BlackBerry and obtain the certificates necessary to sign applications ([[Developer Certificate]]). Its status is displayed at top-right corner of the **Signing** tab in plugin's settings.
 
  ![Signing](images/bb-options-signing-registered.png)
 
