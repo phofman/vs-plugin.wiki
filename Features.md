@@ -13,7 +13,7 @@
  * dedicated tool-window to copy files to/from the target device
  * integrated GDB debugger
  * bar-descriptor visual editor
-
+* capture runtime logs from running and debugged applications
 
 #Not Supported Features
 
