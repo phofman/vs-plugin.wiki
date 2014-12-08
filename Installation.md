@@ -25,7 +25,7 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
 3. [_Optional_] Download and install **[VSIX package](/phofman/vs-plugin/releases/latest)** for your Visual Studio version
 
- If you want to enable the plugin inside multiple versions of Visual Studio, download and install as many VSIX packages as you like. It's all possible and more - you will need to configure it only once! All the plugins share the sample storage, where the settings are kept ([[Registry Settings]]).
+ If you want to enable the plugin inside multiple versions of Visual Studio, download and install as many VSIX packages as you like. It's all possible and more - you will need to configure it only once! All the plugins share the sample storage, where the settings are kept (check [[Registry Settings]]).
 
  Skipping this step is possible (as MSBuild extensions do all the job), but not recommended. The VSIX package is the essential part of this project and enables inside Visual Studio features like:
  * BlackBerry dedicated menus
@@ -35,4 +35,6 @@ There are 3 steps required to let you start BlackBerry development with Visual S
  * custom bar-descriptor.xml visual editor
  * and more!
 
-> _NOTE: Custom VSIX packages are not allowed for VS Express editions._
+ > _NOTE: Custom VSIX packages are not allowed for VS Express editions._
+
+ VSIX packages are available through 'Extensions and Updates' inside the Visual Studio. Simply search for 'BB10' items or visit the Gallery for [VS2010](https://visualstudiogallery.msdn.microsoft.com/91f71ea5-32eb-41f0-8229-cba59c1bfdca), [VS2012](https://visualstudiogallery.msdn.microsoft.com/139048c3-6c63-44ab-8bfc-f406167de54b) and [VS2013](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2).
