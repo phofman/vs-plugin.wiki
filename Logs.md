@@ -18,7 +18,9 @@ Message should already contain Window's style line ending.
 
 From the process perspective, at launch time, the standard output was redirected to a file:
 
- <sandbox>/logs/log
+```
+ <app_sandbox>/logs/log
+```
 
 ##Usage - slog2
 
