@@ -20,7 +20,7 @@ This guide will quickly explain, how to achieve it effortlessly.
 
  Select the one that matches best your needs. Also, new project may be created in the same folder, where original Momentics project is. Otherwise it will be created as a subfolder next to the opened solution (or if solution doesn't exist yet, inside the default location for new projects of Visual Studio).
 
- The new project:
+### The new project
  
  ![Import Summary](images/project-import-summary.png)
 
