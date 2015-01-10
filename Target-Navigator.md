@@ -13,8 +13,9 @@ This should open a window similar to this one:
 *TargetNavigator* window is able to:
  * list known devices and simulators (this list is in sync with any other list in Visual Studio)
  * connect/disconnect with any of them (even if Momentics is running in background and already connected)
- * list running processes
+ * list running processes (with properties like: process-identifier, path to executable, launch arguments and environment variables)
  * kill selected process
+ * start/stop console log capturing for selected process
  * list and navigate over files and folders
  * create/rename/delete files and folders
  * copy files and folders to/from the device
