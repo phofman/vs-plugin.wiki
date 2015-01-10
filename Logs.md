@@ -28,7 +28,7 @@ From the running process perspective, at launch time, the standard output was re
  <app_sandbox>/logs/log
 ```
 
-> For example: */accounts/1000/appdata/pl.codetitans.pomidorro.testDev_s_pomidorrodd0d2f21/logs/log*
+> For example: */accounts/1000/appdata/com.codetitans.FallingBlocks.testDev_llingBlocksb07fdb40/logs/log*
 
 ![Target Navigator](images/logs-target-navigator.png)
 
