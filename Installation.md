@@ -17,6 +17,8 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
 2. [**Required**] Download and extract **[new MSBuild platforms](/phofman/vs-plugin/releases/latest)**
 
+ > Since the version v3.4 the plugin installed in Visual Studio is capable of populating the MSBuild itself, although it requires granting administrator privileges during the process. Installation can be triggered from "*Error List*" window or from *MSBuild* options page.
+
  Typical location: "C:\Program Files (x86)\MSBuild" on 64-bit machines
 
  or "C:\Program Files\MSBuild" on 32-bit machines.
