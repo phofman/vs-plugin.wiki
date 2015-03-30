@@ -25,6 +25,8 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  It adds a '**BlackBerry**' build platform next to the ARM, x86, x64, Itanium for Visual C++ projects (from Microsoft.Cpp folder) and required BlackBerry QNX-tools. Targeting this new platform will let you compile your code using QCC and tools will enable packaging it into a BAR file, signing and deployment on simulator or device.
 
+  > When the Package tries to update MSBuild from the Visual Studio 2010 on Windows XP, make sure to **uncheck** the "Protect my computer and data from unauthorized program activity" as this will effectively lower required privileges and won't let to write inside Program Files folder.
+
 3. [_Optional_] Download and install **[VSIX package](/phofman/vs-plugin/releases/latest)** for your Visual Studio version
 
  If you want to enable the plugin inside multiple versions of Visual Studio, download and install as many VSIX packages as you like. It's all possible and more - you will need to configure it only once! All the plugins share the sample storage, where the settings are kept (check [[Registry Settings]]).
