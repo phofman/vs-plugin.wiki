@@ -9,3 +9,7 @@
 * My project hanged or is a card running in background, is there any way to close this process?
 
 > Yes. Target Navigator is capable of listing running processes and terminating selected one.
+
+* Auto-update-MSBuild feature of the package from inside Visual Studio 2010 fails on Windows XP. Do I do anything wrong?
+
+> Default settings of the RunAs dialog prevent from manipulations inside "Program Files" folder. To upgrade without any issues uncheck the "Protect my computer and data from unauthorized program activity" next to the current user name.
