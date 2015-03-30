@@ -26,5 +26,5 @@ List of known problems _(last update 2015-03-30)_:
 
  > **Workaround:** Please keep the one way of producing logs or knowing the root cause of this issue - just ignore it. Decreasing the console-logs refresh time can sometimes help a bit.
 
-9. Auto-update MSBuild feature of the package from inside Visual Studio 2010 fails on Windows XP.
-> **Comment:** Default settings of the RunAs dialog prevent from manipulations inside Program Files folder. To upgrade without any issues uncheck the "Protect my computer and data from unauthorized program activity" next to the current user name.
+9. Auto-update-MSBuild feature of the package from inside Visual Studio 2010 fails on Windows XP.
+> **Comment:** Default settings of the RunAs dialog prevent from manipulations inside "Program Files" folder. To upgrade without any issues uncheck the "Protect my computer and data from unauthorized program activity" next to the current user name.
