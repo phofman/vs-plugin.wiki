@@ -3,6 +3,7 @@
 * compile, link, sign C/C++ application projects for BB10 platform inside Visual Studio
 * support for OpenGL and Cascades applications
 * support for x86 and ARMv7 toolchains
+* support for C++11 features (for non-Cascades applications)
 * native Visual Studio integration:
  * dedicated MSBuild platform for BlackBerry
  * dedicated project templates
