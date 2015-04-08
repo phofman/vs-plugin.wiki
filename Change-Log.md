@@ -1,3 +1,10 @@
+**v3.5.0** (_2015-04-08_):
+ * added support for C++11 (g++,4.8.2+) for non-Cascades applications (#40)
+ * ported projects to use new ZipArchive API (#20) for .NET 4.5
+ * fixed connectivity issues of TargetNavigator on Windows XP
+ * improved MSBuildExtender to work smoothly on Windows XP
+ * fixed typos and warnings in some new-project files
+
 **v3.4.0** (_2015-03-25_)
  * incorporates bug-fixes released as [BlackBerry plug-in 3.0 Gold for Visual Studio](http://developer.blackberry.com/native/downloads/)
  * fixed crash, when evaluating incorrect expressions (blackberry/VSPlugin/#676)
