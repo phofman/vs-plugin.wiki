@@ -17,6 +17,7 @@ Configuration
 Getting Started
  * [[Create New Project]]
  * [[Port Existing Project]]
+ * [[Device and Simulator Builds]]
  * [[Debug Project]]
  * [[Logs]]
  * [[Target Navigator]]
