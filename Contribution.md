@@ -23,3 +23,8 @@ This project contains the following code branches:
 3. Send a pull request from your fork back to the **vs-plugin** repository.
 4. I will review your code and merge. Please try to follow the standard C# coding conventions to keep this proces smooth.
 
+#Reference material
+* [Using Microsoft Visual Studio] (https://developer.blackberry.com/native/documentation/core/vs_using_microsoft_visual_studio.html)
+* [GDB Commands] (http://sourceware.org/gdb/onlinedocs/gdb/GDB_002fMI.html)
+
+
