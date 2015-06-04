@@ -26,4 +26,4 @@ Or if you are only interested in sources, maybe it will make your future Visual 
 
 Read more details at [[Contribution]] section.
 
-I you have any improvement in mind don't hesitate to put it on [that list](/phofman/vs-plugin/labels/feature).
+If you have any improvement in mind don't hesitate to put it on [that list](/phofman/vs-plugin/labels/feature).
