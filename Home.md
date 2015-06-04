@@ -23,7 +23,7 @@ The code you are looking at now is the result of months of my work. It's clean a
 Or if you are only interested in sources, maybe it will make your future Visual Studio integrations better, looking at tricks I have implemented. Or maybe you will see my coding-style and will hire me, to improve your extensions.
 
 #Code Contribution
-There is only one requirement involved in participation in this code. Since I am continuously pushing parts of this code to [master repository](/blackberry/VSPlugin), you will need to sign some documents first to become the BlackBerry's [open-source contributor](http://blackberry.github.io/howToContribute.html) and appear on the [list of approved signatories](http://blackberry.github.io/approvedSignatories.html). After that I won't make any problems accepting the changes, unless I find something in source-code of the pull-request.
 
-Anyway, I am open to hear any improvements you would like to see in this plugin. Make sure to put them on [that list](/phofman/vs-plugin/labels/feature).
+Read more details at [[Contribution]] section.
 
+I you have any improvement in mind don't hesitate to put it on [that list](/phofman/vs-plugin/labels/feature).
