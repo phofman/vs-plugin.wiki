@@ -12,7 +12,7 @@ Both BlackBerry QNX platforms are supported:
 This plugin has been written in a way to work on extreme configurations. It works fine on:
 
 * [Visual Studio 2010 Professional](https://visualstudiogallery.msdn.microsoft.com/91f71ea5-32eb-41f0-8229-cba59c1bfdca) or above
-* [Visual Studio 2012 Professional](https://visualstudiogallery.msdn.microsoft.com/139048c3-6c63-44ab-8bfc-f406167de54b) or above
+* [Visual Studio 2012 Professional](https://visualstudiogallery.msdn.microsoft.com/de47fd53-e7ae-4bd6-a59a-73a6bf8efae3) or above
 * [Visual Studio 2013 Professional](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2) or above
 * [Visual Studio 2013 Community Edition](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2)!
 * [Visual Studio Express for Windows](/phofman/vs-plugin/releases/latest) (with limited set of features - only edition, compilation and deployment)
