@@ -1,4 +1,4 @@
-Here is a set of useful references that could help you start:
+Here is a set of useful references that could help you to start coding:
 
 BlackBerry help docs:
  * [BB10 NativeCore](http://developer.blackberry.com/native/documentation/core/framework.html)
