@@ -17,6 +17,7 @@ Configuration
 Getting Started
  * [[Create New Project]]
  * [[Port Existing Project]]
+ * [[Qt Project for PlayBook]]
  * [[Device and Simulator Builds]]
  * [[Debug Project]]
  * [[Logs]]
