@@ -15,6 +15,8 @@ This plugin has been written in a way to work on extreme configurations. It work
 * [Visual Studio 2012 Professional](https://visualstudiogallery.msdn.microsoft.com/de47fd53-e7ae-4bd6-a59a-73a6bf8efae3) or above
 * [Visual Studio 2013 Professional](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2) or above
 * [Visual Studio 2013 Community Edition](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2)!
+* [Visual Studio 2015 Professional](https://visualstudiogallery.msdn.microsoft.com/2b21e9d1-a54b-4d58-878f-2d53604e85b1) or above
+* [Visual Studio 2015 Community Edition](https://visualstudiogallery.msdn.microsoft.com/2b21e9d1-a54b-4d58-878f-2d53604e85b1)!
 * [Visual Studio Express for Windows](/phofman/vs-plugin/releases/latest) (with limited set of features - only edition, compilation and deployment)
 
 The same time it runs on:
@@ -22,6 +24,7 @@ The same time it runs on:
 * Windows XP (x86)
 * Windows 7 (x86/x64)
 * Windows 8 (x86/x64)
+* Windows 10 (x86/x64)
 
 > However, if you have an i3 or better processor and Windows 8 with Hyper-V installed (needed for example for Windows Phone 8 development), you might experience problems running BlackBerry simulators.
 
