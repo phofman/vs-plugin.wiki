@@ -1,3 +1,7 @@
+**v3.6.0** (_2015-06-30_):
+ * added support of Visual Studio 2015 (#45)
+ * added "Qt 4.8.3 for PlayBook" projects suport
+
 **v3.5.0** (_2015-04-08_):
  * added support for C++11 (g++,4.8.2+) for non-Cascades applications (#40)
  * ported projects to use new ZipArchive API (#20) for .NET 4.5
