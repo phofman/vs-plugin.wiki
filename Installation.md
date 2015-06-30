@@ -41,4 +41,4 @@ There are 3 steps required to let you start BlackBerry development with Visual S
 
  > _NOTE: Custom VSIX packages are not allowed for VS Express editions._
 
- VSIX packages are available through 'Extensions and Updates' inside the Visual Studio. Simply search for 'BB10' items or visit the Gallery for [VS2010](https://visualstudiogallery.msdn.microsoft.com/91f71ea5-32eb-41f0-8229-cba59c1bfdca), [VS2012](https://visualstudiogallery.msdn.microsoft.com/139048c3-6c63-44ab-8bfc-f406167de54b) and [VS2013](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2).
+ VSIX packages are available through 'Extensions and Updates' inside the Visual Studio. Simply search for 'BB10' items or visit the Gallery for [VS2010](https://visualstudiogallery.msdn.microsoft.com/91f71ea5-32eb-41f0-8229-cba59c1bfdca), [VS2012](https://visualstudiogallery.msdn.microsoft.com/139048c3-6c63-44ab-8bfc-f406167de54b), [VS2013](https://visualstudiogallery.msdn.microsoft.com/9a03ae7e-b786-41a7-a63b-dc0d9fe818d2) and [VS2015](https://visualstudiogallery.msdn.microsoft.com/2b21e9d1-a54b-4d58-878f-2d53604e85b1).
