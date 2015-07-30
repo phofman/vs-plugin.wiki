@@ -1,3 +1,7 @@
+**v3.6.4** (_2015-07-31_):
+ * underlying makefile system respects 'ExcludedFromBuild' (#47)
+ * fixed Cascades templates (not updating makefile with project name)
+
 **v3.6.3** (_2015-07-20_):
  * fixed issues for VS2015 distribution:
    - broken device .bar file deployment
