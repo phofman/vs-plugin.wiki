@@ -1,3 +1,11 @@
+**v3.7.0** (_2015-10-27_):
+ * added support of [MIEngine](https://github.com/Microsoft/MIEngine) - Microsoft supported GDB wrapper (VS2015+ only)
+ * small fixes around QML templates for PlayBook (missing files and runtime env-vars)
+ * fixed several possible crashes:
+   - at startup due to improper SolutionBuild.StartupProjects usage
+   - double GDB-output dispose
+   - missing debugee process running on target device, while attaching
+
 **v3.6.4** (_2015-07-31_):
  * underlying makefile system respects 'ExcludedFromBuild' (#47)
  * fixed Cascades templates (not updating makefile with project name)
